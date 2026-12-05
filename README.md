@@ -5,12 +5,12 @@
 
 | Platform | Download | Версия |
 | --- | --- | --- |
-| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-messenger-windows-x64.exe) | 1.0.13 |
+| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-messenger-windows-x64.exe) | 1.0.14 |
 | Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.14/957-community.apk) | 1.0.14 |
 | Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.14/957-migrate-android9.apk) | 1.0.14 |
-| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-messenger-linux-x86_64-1.0.13.tar.gz) | 1.0.13 |
-| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-node_1.0.13-1_amd64.deb) | 1.0.13 |
-| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-node_1.0.13-1_arm64.deb) | 1.0.13 |
+| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-messenger-linux-x86_64-1.0.14.tar.gz) | 1.0.14 |
+| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-node_1.0.14-1_amd64.deb) | 1.0.14 |
+| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-node_1.0.14-1_arm64.deb) | 1.0.14 |
 
 **Windows and Linux** open the desktop messenger and 957 PAY. Run `957-desktop` on a Linux desktop, `957-wallet` for the terminal wallet or `957-node` for the server node. Windows may show **Unknown publisher** for this EXE. Release files have a separate signed 957 manifest.
 
@@ -18,19 +18,19 @@
 
 **Linux Desktop archive** · Extract the archive and run `./957` in the extracted `957` folder. Распакуйте архив и запустите `./957` из папки `957`.
 
-**Android 1.0.14.** Internet messages and participant VPN are free. Update both devices. A wallet is optional.
+**Free Internet chats and Android VPN.** Update both devices. A participant can relay encrypted messages when a direct connection is unavailable. If no peer is reachable, the message waits on the sender's device. Android VPN uses an explicitly shared participant connection.
 
-**Android 1.0.14.** Переписка и VPN через участников бесплатны. Установите обновление на оба устройства.
+**Бесплатная переписка и VPN на Android.** Обновите оба устройства. Доставку подтверждает устройство адресата. Когда прямая связь недоступна, зашифрованное письмо может передать узел участника. Для VPN владелец отдельно разрешает использование своего подключения.
 
-On **Android**, open **Profile → 957 PAY** to create or restore a wallet. На **Android** откройте **Профиль → 957 PAY**, чтобы создать или восстановить кошелёк.
+957 PAY is optional. Кошелёк 957 PAY можно использовать отдельно.
 
-[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.14) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.13)
+[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.14) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.14)
 
 ## Network 957
 
 [Signed developer directory · Серверы разработчика](https://github.com/tema957/matrix-957/blob/main/catalog.json) · [Registered public nodes · Общедоступные узлы](https://github.com/tema957/matrix-957/blob/public-nodes/public-nodes.json)
 
-[Signed connection addresses · Подписанные адреса подключения](https://github.com/tema957/matrix-957/blob/main/routes.json)
+[Signed registrar addresses · Адреса регистраторов](https://github.com/tema957/matrix-957/blob/main/routes.json)
 
-On Android, open **Chats → Network 957 → Connect** to get your +957 number. The device keeps the cold account. The registrar holds its public routing record. На Android откройте **Чаты → Сеть 957 → Подключиться**, чтобы получить свой номер +957.
+On Android, open **Сеть 957 → Интернет → Подключение → Подключиться к Сети 957** to review and publish your device address. The registrar accepts signed registration and renewal requests. Clients read GitHub and cache signed device records. Участники читают каталог без входа в GitHub. Сервер основателя принимает заявки и обновляет записи в каталоге.
 <!-- 957-downloads:end -->
