@@ -6,8 +6,8 @@
 | Platform | Download | Версия |
 | --- | --- | --- |
 | Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-messenger-windows-x64.exe) | 1.0.13 |
-| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.13/957-community.apk) | 1.0.13 |
-| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.13/957-migrate-android9.apk) | 1.0.13 |
+| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.14/957-community.apk) | 1.0.14 |
+| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.14/957-migrate-android9.apk) | 1.0.14 |
 | Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-messenger-linux-x86_64-1.0.13.tar.gz) | 1.0.13 |
 | Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-node_1.0.13-1_amd64.deb) | 1.0.13 |
 | Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.13/957-node_1.0.13-1_arm64.deb) | 1.0.13 |
@@ -18,13 +18,13 @@
 
 **Linux Desktop archive** · Extract the archive and run `./957` in the extracted `957` folder. Распакуйте архив и запустите `./957` из папки `957`.
 
-**Paid chat in 1.0.13** · At publication Solana mainnet runs V1. Message charges and delivery payouts require the approved immutable V2 deployment.
+**Android 1.0.14.** Internet messages and participant VPN are free. Update both devices. A wallet is optional.
 
-**Платная переписка в 1.0.13** · На момент выпуска в основной сети Solana работает V1. Для списаний за сообщения и выплат требуется утверждённая неизменяемая программа V2.
+**Android 1.0.14.** Переписка и VPN через участников бесплатны. Установите обновление на оба устройства.
 
 On **Android**, open **Profile → 957 PAY** to create or restore a wallet. На **Android** откройте **Профиль → 957 PAY**, чтобы создать или восстановить кошелёк.
 
-[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.13) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.13)
+[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.14) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.13)
 
 ## Network 957
 
