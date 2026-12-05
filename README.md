@@ -6,8 +6,8 @@
 | Platform | Download | Версия |
 | --- | --- | --- |
 | Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-messenger-windows-x64.exe) | 1.0.14 |
-| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.14/957-community.apk) | 1.0.14 |
-| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.14/957-migrate-android9.apk) | 1.0.14 |
+| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.15/957-community.apk) | 1.0.15 |
+| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.15/957-migrate-android9.apk) | 1.0.15 |
 | Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-messenger-linux-x86_64-1.0.14.tar.gz) | 1.0.14 |
 | Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-node_1.0.14-1_amd64.deb) | 1.0.14 |
 | Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-node_1.0.14-1_arm64.deb) | 1.0.14 |
@@ -22,9 +22,13 @@
 
 **Бесплатная переписка и VPN на Android.** Обновите оба устройства. Доставку подтверждает устройство адресата. Когда прямая связь недоступна, зашифрованное письмо может передать узел участника. Для VPN владелец отдельно разрешает использование своего подключения.
 
+**Updating Android 1.0.11–1.0.14.** If the in-app installer does not open, download the regular Android APK above, open the file and choose **Update**. Installing over your existing 957 keeps its local data.
+
+**Обновление Android с 1.0.11–1.0.14.** Если встроенная установка не открылась, скачайте обычный APK по ссылке выше, откройте файл и нажмите **Обновить**. Установка поверх 957 сохраняет данные приложения.
+
 957 PAY is optional. Кошелёк 957 PAY можно использовать отдельно.
 
-[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.14) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.14)
+[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.15) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.14)
 
 ## Network 957
 
