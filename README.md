@@ -5,12 +5,12 @@
 
 | Platform | Download | Версия |
 | --- | --- | --- |
-| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-messenger-windows-x64.exe) | 1.0.14 |
-| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.15/957-community.apk) | 1.0.15 |
-| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.15/957-migrate-android9.apk) | 1.0.15 |
-| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-messenger-linux-x86_64-1.0.14.tar.gz) | 1.0.14 |
-| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-node_1.0.14-1_amd64.deb) | 1.0.14 |
-| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.14/957-node_1.0.14-1_arm64.deb) | 1.0.14 |
+| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.16/957-messenger-windows-x64.exe) | 1.0.16 |
+| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.16/957-community.apk) | 1.0.16 |
+| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.16/957-migrate-android9.apk) | 1.0.16 |
+| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.16/957-messenger-linux-x86_64-1.0.16.tar.gz) | 1.0.16 |
+| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.16/957-node_1.0.16-1_amd64.deb) | 1.0.16 |
+| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.16/957-node_1.0.16-1_arm64.deb) | 1.0.16 |
 
 **Windows and Linux** open the desktop messenger and 957 PAY. Run `957-desktop` on a Linux desktop, `957-wallet` for the terminal wallet or `957-node` for the server node. Windows may show **Unknown publisher** for this EXE. Release files have a separate signed 957 manifest.
 
@@ -26,9 +26,13 @@
 
 **Обновление Android с 1.0.11–1.0.14.** Если встроенная установка не открылась, скачайте обычный APK по ссылке выше, откройте файл и нажмите **Обновить**. Установка поверх 957 сохраняет данные приложения.
 
+**Android 1.0.16.** Set a profile photo to share with peers. The updater shows download, verification and installation progress. Android asks you to confirm installation. VPN selects an available operator automatically. When direct access is unavailable, the network needs a reachable volunteer relay.
+
+**Android 1.0.16.** В профиле можно выбрать фото для обмена между устройствами. При обновлении видны загрузка, проверка APK и установка. Android предложит подтвердить установку. Для подключения к VPN приложение само выбирает доступного оператора. Если прямой связи нет, для соединения нужен доступный узел добровольца.
+
 957 PAY is optional. Кошелёк 957 PAY можно использовать отдельно.
 
-[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.15) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.14)
+[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.16) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.16)
 
 ## Network 957
 
@@ -37,4 +41,10 @@
 [Signed registrar addresses · Адреса регистраторов](https://github.com/tema957/matrix-957/blob/main/routes.json)
 
 On Android, open **Сеть 957 → Интернет → Подключение → Подключиться к Сети 957** to review and publish your device address. The registrar accepts signed registration and renewal requests. Clients read GitHub and cache signed device records. Участники читают каталог без входа в GitHub. Сервер основателя принимает заявки и обновляет записи в каталоге.
+
+Ubuntu automatically renews the signed directory used by 1.0.16. Ubuntu автоматически продлевает срок подписанного каталога для клиентов 1.0.16. [VPN directory · Каталог VPN](https://github.com/tema957/matrix-957/blob/public-nodes/vpn/participants.json)
+
+**Host a volunteer relay on Ubuntu.** On a publicly reachable participant server, run `957-node serve-free-relay --vpn-relay`. Allow incoming TCP 39572 and TCP/UDP 53000–53031. The Android operator provides the Internet exit. 
+
+**Как помочь телефонам за NAT.** На сервере участника с публичным адресом запустите `957-node serve-free-relay --vpn-relay`. Нужны входящие TCP 39572 и TCP/UDP 53000–53031. Посредник передаёт зашифрованные пакеты. Выход в интернет предоставляет телефон оператора.
 <!-- 957-downloads:end -->
