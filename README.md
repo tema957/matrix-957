@@ -1,35 +1,39 @@
-<!-- 957-downloads:start -->
-# 957
+# <img src="assets/957-seal.webp" width="56" height="56" alt=""> 957
 
-## Downloads · Скачать
+**English** · [Русский](README.ru.md)
 
-| Platform | Download | Версия |
+957 is a messenger for Android, Windows and Linux. You get a **+957 number** and an encrypted account you can export to another device. Internet messaging is free. A message shows **Delivered** when the recipient’s device confirms receipt.
+
+## Download 957
+
+<!-- 957-platforms:v2:start -->
+| Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-messenger-windows-x64.exe) | 1.0.20 |
-| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.20/957-community.apk) | 1.0.20 |
-| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.20/957-migrate-android9.apk) | 1.0.20 |
-| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-messenger-linux-x86_64-1.0.20.tar.gz) | 1.0.20 |
-| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-node_1.0.20-1_amd64.deb) | 1.0.20 |
-| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-node_1.0.20-1_arm64.deb) | 1.0.20 |
+| Android 8+ | 1.0.22 | [APK](https://github.com/tema957/matrix-957/releases/latest/download/957-community.apk) |
+| Windows 10/11 x64 | 1.0.20 | [EXE](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-messenger-windows-x64.exe) |
+| Linux Desktop x86-64 (glibc 2.35+) | 1.0.20 | [TAR.GZ](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-messenger-linux-x86_64-1.0.20.tar.gz) |
+| Ubuntu Server amd64 | 1.0.20 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-node_1.0.20-1_amd64.deb) |
+| Ubuntu Server arm64 | 1.0.20 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.20/957-node_1.0.20-1_arm64.deb) |
+<!-- 957-platforms:v2:end -->
 
-**Windows and Linux** open the desktop messenger and 957 PAY. Run `957-desktop` on a Linux desktop, `957-wallet` for the terminal wallet or `957-node` for the server node. Windows may show **Unknown publisher** for this EXE. Release files have a separate signed 957 manifest.
+Android and desktop releases have separate version numbers. [Android release notes](https://github.com/tema957/matrix-957/releases/latest) · [All releases](https://github.com/tema957/matrix-957/releases)
 
-**Windows и Linux** открывают настольный мессенджер и «957 PAY». В Linux команда `957-desktop` запускает графическое приложение, `957-wallet` открывает кошелёк в терминале, `957-node` запускает серверный узел. Windows может показать «Неизвестный издатель». Подпись манифеста 957 проверяется отдельно.
+### Install or update
 
-**Linux Desktop archive** · Extract the archive and run `./957` in the extracted `957` folder. Распакуйте архив и запустите `./957` из папки `957`.
+- **Android.** For a new installation, open the APK from the table. Already using 957? Open **Settings → Updates → Download and install**, then confirm the update in Android. The app verifies the download and installs over your existing account and chats.
+- **Windows.** Open the x64 EXE. Windows can display **Unknown publisher** for the 1.0.20 executable.
+- **Linux Desktop.** Extract the archive, open the extracted `957` folder and run `./957`.
+- **Ubuntu Server.** Choose **amd64** for a 64-bit Intel or AMD machine, or **arm64** for a 64-bit ARM machine. The package provides the `957-node` command.
 
-Get the signed update manifests and release notes from the [Android release](https://github.com/tema957/matrix-957/releases/tag/v1.0.20) and the [Windows and Linux release](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.20).
+<details>
+<summary>Updating an old Android installation signed with the previous key</summary>
 
-В описаниях релизов находятся подписанные манифесты обновлений и инструкции. [Android](https://github.com/tema957/matrix-957/releases/tag/v1.0.20) · [Windows и Linux](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.20)
+On Android 9 or later, the in-app updater can select the migration APK for installations such as 0.44 that still use the previous signing key. If you need that file for a manual update, use the [one-time migration APK](https://github.com/tema957/matrix-957/releases/latest/download/957-migrate-android9.apk).
 
-## Network 957 · Сеть 957
+</details>
 
-The application registers device addresses with the 957 registrar over Tor. Chat, device-hosted sites and VPN offers use the device network. GitHub hosts application releases.
+## Inside the app
 
-Приложение регистрирует адрес устройства через Tor на регистраторе 957. В приложении можно открыть чат, сайт участника или предложение VPN. На GitHub публикуются обновления.
+Find a contact by their +957 number and open a chat. **Network 957** also lets participants host sites and offer VPN connections. On Android, **Profile → 957 PAY** opens the optional wallet, and **Settings → Language** lets you choose a language or follow the device setting.
 
-
-Internet chat is free. Update both devices. A VPN provider chooses a rate, including zero. A paid session is billed for the traffic confirmed by both devices and requires the buyer's approval in 957 PAY.
-
-Переписка через интернет бесплатна. Обновите оба устройства. Поставщик VPN задаёт цену, включая нулевую. Платный сеанс рассчитывается по согласованному объёму трафика и требует подтверждения покупателя в 957 PAY.
-<!-- 957-downloads:end -->
+GitHub hosts the official installers, signed update manifests and release notes. The app registers devices with the 957 registrar over Tor.
