@@ -22,7 +22,8 @@ Android and desktop releases have separate version numbers. [Android release not
 ### Install or update
 
 - **Android.** For a new installation, open the APK from the table. Already using 957? Open **Settings → Updates → Download and install**, then confirm the update in Android. The app verifies the download and installs over your existing account and chats.
-- **Windows.** Open the x64 EXE. Windows can display **Unknown publisher** for the 1.0.20 executable.
+- **957 Keyboard.** If you use the separate keyboard, open **Settings → Tools → 957 Keyboard** after updating 957. Choose the update and confirm installation in Android.
+- **Windows.** Open the x64 EXE. Windows may show **Unknown publisher** because the EXE lacks an Authenticode signature. The built-in 957 updater checks the signed update manifest and the file checksum.
 - **Linux Desktop.** Extract the archive, open the extracted `957` folder and run `./957`.
 - **Ubuntu Server.** Choose **amd64** for a 64-bit Intel or AMD machine, or **arm64** for a 64-bit ARM machine. The package provides the `957-node` command.
 
