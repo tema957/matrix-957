@@ -10,11 +10,11 @@
 | Платформа | Версия | Скачать |
 | --- | --- | --- |
 | Android 8+ | 1.0.25 | [APK](https://github.com/tema957/matrix-957/releases/latest/download/957-community.apk) |
-| Windows 10/11 x64 + 957 Box | 1.0.25 | [ZIP](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.25/957-windows-box-x64-1.0.25.zip) |
-| Windows 10/11 x64 | 1.0.25 | [EXE](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.25/957-messenger-windows-x64.exe) |
-| Linux Desktop x86-64 (glibc 2.35+) | 1.0.25 | [TAR.GZ](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.25/957-messenger-linux-x86_64-1.0.25.tar.gz) |
-| Ubuntu Server amd64 | 1.0.25 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.25/957-node_1.0.25-1_amd64.deb) |
-| Ubuntu Server arm64 | 1.0.25 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.25/957-node_1.0.25-1_arm64.deb) |
+| Windows 10/11 x64 + 957 Box | 1.0.26 | [ZIP](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.26/957-windows-box-x64-1.0.26.zip) |
+| Windows 10/11 x64 | 1.0.26 | [EXE](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.26/957-messenger-windows-x64.exe) |
+| Linux Desktop x86-64 (glibc 2.35+) | 1.0.26 | [TAR.GZ](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.26/957-messenger-linux-x86_64-1.0.26.tar.gz) |
+| Ubuntu Server amd64 | 1.0.26 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.26/957-node_1.0.26-1_amd64.deb) |
+| Ubuntu Server arm64 | 1.0.26 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.26/957-node_1.0.26-1_arm64.deb) |
 <!-- 957-platforms:v2:end -->
 
 Android и версии для компьютеров обновляются отдельно, поэтому их номера могут различаться. [Что нового в Android](https://github.com/tema957/matrix-957/releases/latest) · [Все выпуски](https://github.com/tema957/matrix-957/releases)
