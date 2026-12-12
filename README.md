@@ -9,7 +9,7 @@
 <!-- 957-platforms:v2:start -->
 | Platform | Version | Download |
 | --- | --- | --- |
-| Android 8+ | 1.0.33 | [APK](https://github.com/tema957/matrix-957/releases/latest/download/957-community.apk) |
+| Android 8+ | 1.0.34 | [APK](https://github.com/tema957/matrix-957/releases/latest/download/957-community.apk) |
 | Windows 10/11 x64 | 1.0.33 | [EXE](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.33/957-messenger-windows-x64.exe) |
 | Linux Desktop x86-64 (glibc 2.35+) | 1.0.33 | [TAR.GZ](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.33/957-messenger-linux-x86_64-1.0.33.tar.gz) |
 | Ubuntu Server amd64 | 1.0.33 | [DEB](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.33/957-node_1.0.33-1_amd64.deb) |
