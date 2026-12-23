@@ -1,8 +1,14 @@
-# <img src="assets/957-seal.webp" width="56" height="56" alt=""> 957
+**English** · [Русский](README.ru.md)　／　[Download 957](#download-957) · [All releases](https://github.com/tema957/matrix-957/releases)
 
-**English** · [Русский](README.ru.md)
+# 957 · Your phone can be the server
 
-957 is a messenger for Android, Windows and Linux. You get a **+957 number** and an encrypted account you can export to another device. Internet messaging is free. A message shows **Delivered** when the recipient’s device confirms receipt.
+You text a friend, “Want to play?” They open the game on a tablet. **The game loads from the very phone you sent the message from.**
+
+957 is a free messenger for Android, Windows and Linux. It gives you a **+957 number** for conversations and a place to publish a site or a game on your own device. You can do this without renting a server. We want publishing something of your own to feel as easy as sending a message.
+
+![A contact’s recent messages, the Orbit game and the site editor in 957](assets/screens/957-showcase.png)
+
+<p align="center"><a href="assets/screens/profile.png">Contact profile</a>　·　<a href="assets/screens/orbit.png">Orbit</a>　·　<a href="assets/screens/editor.png">Site editor</a></p>
 
 ## Download 957
 
@@ -33,8 +39,31 @@ On Android 9 or later, the in-app updater can select the migration APK for insta
 
 </details>
 
-## Inside the app
+On Android, you’ll find the optional wallet under **Profile → 957 PAY**. You can message people for free without setting up a wallet. In **Settings → Language**, choose your preferred language or follow the device setting.
 
-Find a contact by their +957 number and open a chat. **Network 957** also lets participants host sites and offer VPN connections. On Android, **Profile → 957 PAY** opens the optional wallet, and **Settings → Language** lets you choose a language or follow the device setting.
+## A lighthouse running on a phone
 
-GitHub hosts the official installers, signed update manifests and release notes. The app registers devices with the 957 registrar over Tor.
+We published **Pharos 957**, a tower defense game, on an Android phone. On a tablet we opened its `.957` address, placed three towers and started the first wave. The phone served the game. Once the map loaded, we could finish the round on the tablet even if the phone went offline.
+
+You can try the same idea with a page of your own. Create a draft, add a photo or import a folder with `index.html`. Preview it, pick who can open it and share its address inside 957. The hosting device needs to be reachable for a new visitor to load the page.
+
+| Publish a project | Choose who can visit | Play Pharos |
+| :---: | :---: | :---: |
+| [![Shop page with draft preview and publish controls](assets/screens/projects.png)](assets/screens/projects.png) | [![A site restricted to selected contacts](assets/screens/access.png)](assets/screens/access.png) | [![First wave approaching the lighthouse in Pharos 957](assets/screens/pharos.png)](assets/screens/pharos.png) |
+
+*Open any screenshot at full size. These English interface examples come from several Android builds and game previews. The sample profile and address are fictional.*
+
+## What you control
+
+- **Your conversations.** Find someone by their +957 number. A message can wait in the queue when the connection drops. **Delivered** appears after the recipient’s device confirms receipt. You can export your encrypted account to another device.
+- **Your audience.** Keep a draft on your device, invite selected contacts or publish a site. Closing access stops new requests. Copies visitors already saved stay with them.
+- **Your connection.** Inside **957 Network**, you can choose a participant’s VPN or volunteer your own connection. Sharing your connection is opt-in. Someone else’s traffic will use your internet connection.
+- **Your music.** On Android, 957 Music lets you play tracks in the background and see the size of each download.
+
+## How far can a phone go?
+
+We booted Alpine Linux on an Android phone using **957 Box** and hosted a site inside Linux. A tablet opened the page through 957. When access expired, the tablet could no longer fetch it. Linux kept running. This required a separate experimental build of Box.
+
+**Anonymity, security and freedom** guide the project. Devices register through Tor. Messages can travel between devices over Tor or use a relay. Registration and discovery still rely on the 957 registrar. Our next goal is for trusted contacts to keep reaching each other even if that service goes down.
+
+GitHub hosts the official installers, signed update manifests and release notes. Features vary by platform.
