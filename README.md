@@ -201,7 +201,7 @@ English, German, Kazakh, Arabic from right to left… The app follows your phone
 ### What 957 can’t do yet
 
 - **Live without the registrar.** Registration and finding new people depend on the 957 registrar. Our next goal is for devices that know each other to stay in touch even if it goes down.
-- **Hide everything.** The text of your letters is encrypted. The 957 registrar and relay still see who writes to whom. The app checks for updates directly on GitHub, outside Tor.
+- **Hide everything.** The text of your letters is encrypted. The 957 registrar and relay may be able to see who is in touch with whom. The app checks for updates directly on GitHub, outside Tor.
 - **Open a .957 address in an ordinary browser.** A guest needs the 957 app.
 - **Take back a copy.** Closing access stops new requests. What a visitor has already saved stays with them.
 - **Show you an outside audit.** Nobody independent has reviewed 957’s security yet.
