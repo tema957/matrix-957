@@ -69,7 +69,7 @@ A recording can also outlast its author’s battery. While the author is offline
 </tr>
 </table>
 
-For now only WAV recordings can be opened to others. If the author loses the network, the song may stay silent for several minutes, and after a long break it may not go on by itself.
+For now only WAV recordings can be opened to others. If the author loses the network, the song falls silent, and once they are back it goes on from the same place.
 
 ## A curious glance finds the weather
 
@@ -96,6 +96,19 @@ On a home network where all five built-in bridges were silent, a phone that had 
 <td width="50%" align="center" valign="top"><a href="assets/screens/number-ru.webp"><img src="assets/screens/number-ru.webp" width="320" alt="First start: Tor bridge, registration, number received, Russian interface"></a><br><sub>First start: bridge, registration, number <i>(Russian interface)</i></sub></td>
 </tr>
 </table>
+
+## The ordinary web, but through Tor
+
+Besides your friends’ sites there is everything else. 957 now has a browser for that, **957 Browser**. It opens ordinary sites and .onion addresses and looks words up with Startpage and Brave. The browser itself has no permission to use the internet: every page is brought to it by the Tor inside 957. If the link to Tor breaks, loading stops. It will not go around Tor, even when a page asks for it.
+
+Under the address you see which way the tab goes. Camera, microphone and location are given to one site for ten minutes or an hour, and you take them back whenever you like. **Close the session** wipes tabs, sign-ins and everything sites have stored.
+
+Some sites turn visitors from Tor away. In that case try **Other relays for this tab**. Calls through websites don’t work yet.
+
+<a href="assets/screens/browser-way-ru.webp"><img src="assets/screens/browser-way-ru.webp" width="100%" alt="First page of 957 Browser: a drawing of the way from you through a bridge and Tor to the site, Russian interface"></a>
+<p align="center"><sub>The way of a page through Tor <i>(Russian interface)</i></sub></p>
+
+<p align="center"><a href="assets/screens/browser-site-ru.webp"><img src="assets/screens/browser-site-ru.webp" width="320" alt="A Wikipedia article in 957 Browser with the way through Tor under the address"></a><br><sub>An ordinary site in 957 Browser</sub></p>
 
 ## A free VPN, from people
 
@@ -187,6 +200,7 @@ English, German, Kazakh, Arabic from right to left… The app follows your phone
 | What does “Delivered” mean? | The other person’s device has signed a receipt |
 | Where does the music play from? | The author’s device, or one that agreed to keep the recording |
 | What if Tor is blocked? | 957 looks for a bridge that answers on your network, and you can add your own |
+| Can I open an ordinary site? | Yes, in 957 Browser, and only through Tor |
 | Where are the wallet keys? | On your device |
 | What do letters, sites and members’ VPN cost? | Nothing |
 
@@ -200,7 +214,7 @@ English, German, Kazakh, Arabic from right to left… The app follows your phone
 
 ### What 957 can’t do yet
 
-- **Live without the registrar.** Registration and finding new people depend on the 957 registrar. Our next goal is for devices that know each other to stay in touch even if it goes down.
+- **Live without the registrar.** Registration and finding new people depend on the 957 registrar. Devices that know each other already keep in touch without it: in our trial two devices could not reach it for three days, and letters still arrived in 6 to 7 seconds.
 - **Hide everything.** The text of your letters is encrypted. The 957 registrar and relay may be able to see who is in touch with whom. The app checks for updates directly on GitHub, outside Tor.
 - **Open a .957 address in an ordinary browser.** A guest needs the 957 app.
 - **Take back a copy.** Closing access stops new requests. What a visitor has already saved stays with them.
