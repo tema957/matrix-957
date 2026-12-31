@@ -162,6 +162,8 @@ Sometimes you like someone’s site or game enough to thank its author with more
 
 Some answers deserve a real keyboard. 957 runs on Windows and on a Linux desktop, and as a node without a window on Ubuntu Server. Photos and files of up to 8 MB go straight into the chat once the other person agrees. We tried letters between Windows, a phone and a tablet: twenty out of twenty arrived, the slowest in 26 seconds.
 
+The window speaks English and Russian. You can make the text larger, change the theme, and write and send a letter without touching the mouse. If a file transfer breaks off, it goes on from the same place. Connection diagnostics tells you in one sentence what is happening and what you can do.
+
 <a href="assets/screens/pc-chat-ru.webp"><img src="assets/screens/pc-chat-ru.webp" width="100%" alt="957 on a computer: list of chats and a conversation with a photo inside, Russian interface"></a>
 
 *The desktop app in Russian.*
